@@ -1,6 +1,7 @@
 {
   "qq_number": "2643495851",
   "group_number": "1129085914",
+  "updated_at": "2026-12-03T02:01:24+00:00",
   "skins": [
     {
       "name": "夢ノ蝶",
@@ -9,6 +10,5 @@
       "full": "夢ノ蝶.bds_py_26_light_thumb.png",
       "file_id": "e449bebea56f620d8d90a98514fb5274"
     }
-  ],
-  "updated_at": "2026-12-03T02:01:04+00:00"
+  ]
 }
